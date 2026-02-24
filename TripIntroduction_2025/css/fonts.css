@@ -2389,6 +2389,7 @@
 
 .fa-chevron-right:before {
 	content: "\f054";
+	font-style: normal;
 }
 
 .fa-plus-circle:before {
