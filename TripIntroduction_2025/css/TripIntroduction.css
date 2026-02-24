@@ -197,6 +197,10 @@ z-index: 98;
     .menu-infoDetail-text {
         display: none;
     }
+
+    .menu-infoDetail {
+        padding: 10px;
+}
 }
 
 @media (max-width: 425px) {
@@ -210,6 +214,7 @@ z-index: 98;
     .menu-infoDetail {
         display: flex;
         justify-content: space-around;
+        padding: 10px 0 10px 10px;
     }
 }
 .menu-infoDetail li {
@@ -282,11 +287,12 @@ z-index: 98;
         display: flex;
         align-items: center;
         margin-right: 10px;
+        margin-left: 10px;
     }
 
     .menu-infoDetail li a {
         white-space: nowrap;
-        font-size: 14px;
+        font-size: 18px;
     }
 
     li.trip-map,
@@ -323,6 +329,14 @@ z-index: 98;
     }
 
 }
+@media (max-width: 575.98px) {
+    .menu-infoDetail li a {
+        white-space: nowrap;
+        font-size: 15px;
+    }
+}
+
+
 .menu-infoDetail .share-link {
     border-right: none;
     margin-right:5px ;
